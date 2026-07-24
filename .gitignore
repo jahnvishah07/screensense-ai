@@ -1,0 +1,19 @@
+# Environment variables / API keys
+.env
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Generated screenshots
+screenshots/
+
+# OS files
+.DS_Store
+Thumbs.db
