@@ -99,7 +99,7 @@ GEMINI_API_KEY=your_gemini_api_key_here
 
 Your real API key should only be stored inside `.env`.
 
-## 🚀 Future Improvements
+## Future Improvements
 
 - Support additional AI providers
 - Improve local error classification
